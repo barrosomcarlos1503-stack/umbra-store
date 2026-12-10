@@ -122,10 +122,9 @@ if (bag) {
 }
 
 const giftCardCatalog = [
-  {name:"Steam Gift Card",icon:"S",art:"roblox",packs:[["US$5",5],["US$10",10],["US$20",20],["US$25",25],["US$50",50],["US$100",100]]},
-  {name:"PlayStation Store",icon:"P",art:"ml",packs:[["US$10",10],["US$20",20],["US$25",25],["US$50",50],["US$75",75],["US$100",100]]},
-  {name:"Xbox Gift Card",icon:"X",art:"freefire",packs:[["US$5",5],["US$10",10],["US$15",15],["US$25",25],["US$50",50],["US$100",100]]},
-  {name:"Nintendo eShop",icon:"N",art:"valorant",packs:[["US$10",10],["US$20",20],["US$35",35],["US$50",50],["US$100",100]]}
+  {name:"Xbox Live US",icon:"X",art:"freefire",packs:[["US$10",10]]},
+  {name:"PlayStation Store US",icon:"P",art:"ml",packs:[["US$10",10],["US$25",25],["US$50",50],["US$100",100]],note:"Canjeable únicamente en cuentas PSN de Estados Unidos."},
+  {name:"Nintendo eShop US",icon:"N",art:"valorant",packs:[["US$10",10],["US$20",20]]}
 ];
 const giftGrid = document.querySelector("#giftCardsGrid");
 if (giftGrid) {
@@ -144,7 +143,7 @@ if (giftGrid) {
     const pack=card.packs[Number(select.value)];
     const modal=document.createElement("div");
     modal.className="confirm-backdrop";modal.id="giftConfirmModal";
-    modal.innerHTML='<section class="confirm-card" role="dialog" aria-modal="true"><button class="confirm-close" type="button">×</button><span class="eyebrow">UMBRA STORE · CONFIRMACIÓN</span><div class="confirm-icon">♡</div><h2>¿Agregar esta gift card?</h2><p class="confirm-product"><b>'+card.name+'</b><br>'+pack[0]+'</p><strong class="confirm-price">'+usd(pack[1])+'</strong><div class="confirm-actions"><button class="secondary-btn" type="button" data-cancel>Cancelar</button><button class="primary-btn" type="button" data-confirm>Agregar a mi bolsa</button></div><small class="checkout-note">Valor nominal en USD. Confirmaremos región y disponibilidad antes del pago.</small></section>';
+    modal.innerHTML='<section class="confirm-card" role="dialog" aria-modal="true"><button class="confirm-close" type="button">×</button><span class="eyebrow">UMBRA STORE · CONFIRMACIÓN</span><div class="confirm-icon">♡</div><h2>¿Agregar esta gift card?</h2><p class="confirm-product"><b>'+card.name+'</b><br>'+pack[0]+'</p><strong class="confirm-price">'+usd(pack[1])+'</strong><div class="confirm-actions"><button class="secondary-btn" type="button" data-cancel>Cancelar</button><button class="primary-btn" type="button" data-confirm>Agregar a mi bolsa</button></div><small class="checkout-note">Producto de BONOXS Bolivia. Revisá la región compatible y la disponibilidad antes del pago.</small></section>';
     document.body.appendChild(modal);
     const close=()=>modal.remove();
     modal.querySelector(".confirm-close").addEventListener("click",close);
