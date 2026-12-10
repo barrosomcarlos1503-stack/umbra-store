@@ -1,42 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 680" role="img" aria-labelledby="title desc">
+<title id="title">Mascota gótica kawaii de UMBRA STORE</title><desc id="desc">Personaje chibi con capucha negra de orejas puntiagudas, calavera rosa y lazo violeta.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#401052"/><stop offset=".55" stop-color="#210a2d"/><stop offset="1" stop-color="#100713"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#c34cff" stop-opacity=".75"/><stop offset="1" stop-color="#7a20aa" stop-opacity="0"/></radialGradient>
- <linearGradient id="hood" x2=".2" y2="1"><stop stop-color="#55206e"/><stop offset=".48" stop-color="#1b0b27"/><stop offset="1" stop-color="#090610"/></linearGradient>
- <linearGradient id="skin" x2="0" y2="1"><stop stop-color="#fff1ff"/><stop offset="1" stop-color="#dba9e9"/></linearGradient>
- <linearGradient id="bow" x2="1" y2="1"><stop stop-color="#ffa5ef"/><stop offset="1" stop-color="#9d3be0"/></linearGradient>
- <filter id="shadow"><feGaussianBlur stdDeviation="14"/></filter>
+ <linearGradient id="hood" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#51205f"/><stop offset=".42" stop-color="#1b0c27"/><stop offset="1" stop-color="#08050e"/></linearGradient>
+ <linearGradient id="inner" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a84ed0"/><stop offset="1" stop-color="#3a1554"/></linearGradient>
+ <radialGradient id="face" cx=".42" cy=".25" r=".8"><stop stop-color="#fff8ff"/><stop offset=".68" stop-color="#f0d7f5"/><stop offset="1" stop-color="#c994d8"/></radialGradient>
+ <linearGradient id="bow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb4f1"/><stop offset=".48" stop-color="#cf65ed"/><stop offset="1" stop-color="#7930a5"/></linearGradient>
+ <linearGradient id="paw" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0ff"/><stop offset="1" stop-color="#d5a4e6"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="17"/></filter>
 </defs>
-<rect width="900" height="560" rx="34" fill="url(#bg)"/>
-<ellipse cx="650" cy="300" rx="310" ry="260" fill="url(#glow)"/>
-<g opacity=".45" fill="none" stroke="#d66cff"><path d="M0 85H900M0 470H900" stroke-width="2"/><path d="M40 0V560M860 0V560" stroke-width="2"/></g>
-<g fill="#f0a0ff"><path d="M90 115l12 28 30 4-22 20 5 30-25-14-27 14 6-30-22-20 30-4z"/><path d="M770 72l10 22 24 4-18 16 4 24-20-11-21 11 4-24-18-16 24-4z"/><path d="M480 80l8 17 19 3-14 13 3 19-16-9-17 9 3-19-14-13 19-3z"/></g>
-<g fill="none" stroke="#e07bff" stroke-width="5" opacity=".65"><path d="M40 390q60-90 120 0t120 0"/><path d="M690 460q60-90 120 0"/></g>
-<!-- chibi gothic mascot -->
-<ellipse cx="625" cy="488" rx="205" ry="28" fill="#08040d" opacity=".65" filter="url(#shadow)"/>
-<path d="M492 210Q415 25 485 35Q566 42 598 190Z" fill="#090611" stroke="#c45bff" stroke-width="10"/>
-<path d="M730 190Q778 30 840 46Q890 66 792 230Z" fill="#090611" stroke="#c45bff" stroke-width="10"/>
-<path d="M489 175Q465 65 495 72Q540 86 560 180Z" fill="#54236d"/>
-<path d="M770 180Q810 73 837 83Q852 92 790 196Z" fill="#54236d"/>
-<path d="M455 252Q435 126 555 125Q625 80 714 130Q837 135 817 285Q844 470 648 505Q465 500 455 350Z" fill="url(#hood)" stroke="#bd57ec" stroke-width="11"/>
-<path d="M485 290Q500 205 620 205Q750 202 784 300Q815 422 690 466Q615 490 533 443Q467 399 485 290Z" fill="url(#skin)" stroke="#e8b7f7" stroke-width="7"/>
-<!-- eyes -->
-<path d="M535 342Q565 294 602 340Q596 386 566 389Q538 385 535 342Z" fill="#170b20"/>
-<path d="M662 340Q699 294 731 342Q728 386 696 389Q668 385 662 340Z" fill="#170b20"/>
-<path d="M546 329q19-19 37-2" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
-<path d="M675 328q20-19 39-2" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
-<path d="M622 408q12 12 25 0" fill="none" stroke="#7c3c88" stroke-width="7" stroke-linecap="round"/>
-<!-- skull -->
-<g fill="#f5c5fa" transform="translate(624 255)"><circle r="26"/><path d="M-17 12h34v17h-34z"/><path d="M-9 18v10m9-10v10m9-10v10" stroke="#51215f" stroke-width="5"/></g>
-<!-- bow -->
-<path d="M675 168Q618 102 586 148Q567 188 647 202Q596 246 650 261Q690 269 699 210Q754 263 792 227Q819 194 748 177Q797 126 759 112Q720 96 675 168Z" fill="url(#bow)" stroke="#31113e" stroke-width="10"/>
-<path d="M688 174q17 32 7 49" fill="none" stroke="#f7c1ff" stroke-width="8" stroke-linecap="round"/>
-<rect x="665" y="174" width="43" height="43" rx="12" transform="rotate(15 686 195)" fill="#6d258d" stroke="#f3a3ff" stroke-width="5"/>
-<!-- paws -->
-<ellipse cx="550" cy="463" rx="56" ry="33" fill="#e9c2f4" stroke="#9f5dbb" stroke-width="7"/>
-<ellipse cx="700" cy="463" rx="56" ry="33" fill="#e9c2f4" stroke="#9f5dbb" stroke-width="7"/>
-<path d="M525 463q10 12 22 0m-5 5q10 12 22 0m102-5q10 12 22 0m-5 5q10 12 22 0" fill="none" stroke="#b77ac8" stroke-width="4" stroke-linecap="round"/>
-<!-- mini companion -->
-<g transform="translate(810 405)"><path d="M-52 10Q-65-55-28-64L-4-32Q20-65 47-46L54 10Q60 80 0 85Q-58 76-52 10Z" fill="#100a19" stroke="#a94be0" stroke-width="7"/><circle cx="-18" cy="18" r="7" fill="#e6b8f5"/><circle cx="18" cy="18" r="7" fill="#e6b8f5"/><path d="M-12 43h24l-4 17h-16z" fill="#f1c2fa"/></g>
-<g fill="none" stroke="#f4a4ff" stroke-width="5" stroke-linecap="round"><path d="M180 180q30-40 60 0q-30 52-60 0Z"/><path d="M360 420q26-34 52 0q-26 44-52 0Z"/></g>
+<ellipse cx="386" cy="625" rx="230" ry="31" fill="#09040f" opacity=".65" filter="url(#shadow)"/>
+<ellipse cx="386" cy="330" rx="290" ry="280" fill="#a12bd0" opacity=".13" filter="url(#glow)"/>
+<!-- hood ears -->
+<path d="M202 257Q83 34 178 38Q278 42 332 219Z" fill="#090610" stroke="#d05cff" stroke-width="13" stroke-linejoin="round"/>
+<path d="M558 220Q620 28 701 56Q765 82 603 285Z" fill="#090610" stroke="#d05cff" stroke-width="13" stroke-linejoin="round"/>
+<path d="M190 190Q132 79 178 76Q222 86 272 218Z" fill="url(#inner)"/>
+<path d="M610 208Q673 93 704 95Q718 112 600 250Z" fill="url(#inner)"/>
+<path d="M157 260Q116 119 175 75Q213 53 245 124Q280 191 320 239" fill="none" stroke="#f19cff" stroke-width="6" opacity=".65"/>
+<path d="M578 234Q657 95 700 91" fill="none" stroke="#f19cff" stroke-width="6" opacity=".65"/>
+<!-- main hood -->
+<path d="M143 340Q108 170 244 136Q376 72 510 131Q661 145 645 345Q667 570 403 610Q152 605 143 420Z" fill="url(#hood)" stroke="#b84cde" stroke-width="15"/>
+<path d="M159 330Q153 185 274 160Q396 107 512 161Q628 187 625 345" fill="none" stroke="#64227f" stroke-width="10" opacity=".8"/>
+<!-- face -->
+<path d="M204 345Q212 231 365 226Q526 215 581 341Q621 485 493 545Q382 598 269 530Q181 475 204 345Z" fill="url(#face)" stroke="#f5d8ff" stroke-width="8"/>
+<ellipse cx="246" cy="446" rx="35" ry="18" fill="#f3a2d9" opacity=".35"/>
+<ellipse cx="536" cy="446" rx="35" ry="18" fill="#f3a2d9" opacity=".35"/>
+<!-- eyes with lashes -->
+<path d="M258 386Q293 327 344 381Q344 432 302 443Q267 435 258 386Z" fill="#130b1a"/>
+<path d="M414 381Q466 325 511 386Q505 435 464 443Q425 435 414 381Z" fill="#130b1a"/>
+<path d="M269 365l-22-22m34 12-6-26m-22 45-25-4M493 365l23-22m-35 12 7-26m22 45 25-4" fill="none" stroke="#130b1a" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="294" cy="382" rx="8" ry="13" fill="#fff" opacity=".9"/>
+<ellipse cx="451" cy="382" rx="8" ry="13" fill="#fff" opacity=".9"/>
+<path d="M374 461q12 13 24 0" fill="none" stroke="#783d82" stroke-width="8" stroke-linecap="round"/>
+<circle cx="381" cy="450" r="5" fill="#d987ca"/>
+<!-- skull emblem -->
+<g transform="translate(383 245)">
+ <path d="M-42-2Q-40-47 0-49Q42-47 42-2Q42 21 23 30V49H-23V30Q-42 19-42-2Z" fill="#ff9bdc" stroke="#541b69" stroke-width="7"/>
+ <ellipse cx="-15" cy="-1" rx="9" ry="13" fill="#35113f"/><ellipse cx="15" cy="-1" rx="9" ry="13" fill="#35113f"/>
+ <path d="M0 12l-8 13h16Z" fill="#35113f"/>
+ <path d="M-16 34v12m16-12v12m16-12v12" stroke="#541b69" stroke-width="6" stroke-linecap="round"/>
+</g>
+<!-- oversized pink bow -->
+<g filter="url(#glow)">
+ <path d="M538 175Q468 86 430 126Q397 165 494 222Q416 270 464 307Q509 335 551 253Q618 326 665 285Q704 246 610 207Q679 145 637 112Q595 81 538 175Z" fill="url(#bow)" stroke="#34103f" stroke-width="12" stroke-linejoin="round"/>
+ <path d="M485 142Q520 174 532 211M612 142Q578 172 568 212M476 278Q510 268 530 242M655 264Q615 262 590 238" fill="none" stroke="#ffd4fa" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+ <rect x="520" y="184" width="61" height="61" rx="18" transform="rotate(13 550 214)" fill="#8b3bb0" stroke="#f8b7ff" stroke-width="7"/>
+ <path d="M540 195q17 16 14 35" fill="none" stroke="#ffdfff" stroke-width="6" stroke-linecap="round"/>
+</g>
+<!-- arms and paws resting in front -->
+<path d="M188 535Q201 482 254 483Q302 483 329 536L309 582Q250 602 205 573Z" fill="#170b20" stroke="#a849ca" stroke-width="9"/>
+<path d="M443 535Q480 480 531 487Q578 497 587 546L566 580Q511 604 458 574Z" fill="#170b20" stroke="#a849ca" stroke-width="9"/>
+<ellipse cx="281" cy="545" rx="57" ry="43" fill="url(#paw)" stroke="#b978d0" stroke-width="7"/>
+<ellipse cx="501" cy="545" rx="57" ry="43" fill="url(#paw)" stroke="#b978d0" stroke-width="7"/>
+<path d="M252 545q12 16 25 0m7 4q12 16 25 0m162-4q12 16 25 0m7 4q12 16 25 0" fill="none" stroke="#b47ac6" stroke-width="5" stroke-linecap="round"/>
+<!-- little floating sparkles -->
+<g fill="#f3a4ff" filter="url(#glow)"><path d="M93 305l10 25 25 10-25 10-10 25-10-25-25-10 25-10Z"/><path d="M686 390l8 20 20 8-20 8-8 20-8-20-20-8 20-8Z"/><path d="M122 500l6 15 15 6-15 6-6 15-6-15-15-6 15-6Z"/></g>
 </svg>
