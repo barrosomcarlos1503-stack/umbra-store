@@ -169,5 +169,46 @@ if (bag) {
   }
   renderBag();
 }
+
+const giftCardCatalog = [
+  {name:"Steam Gift Card",icon:"S",art:"roblox",packs:[["US$5",5],["US$10",10],["US$20",20],["US$25",25],["US$50",50],["US$100",100]]},
+  {name:"PlayStation Store",icon:"P",art:"ml",packs:[["US$10",10],["US$20",20],["US$25",25],["US$50",50],["US$75",75],["US$100",100]]},
+  {name:"Xbox Gift Card",icon:"X",art:"freefire",packs:[["US$5",5],["US$10",10],["US$15",15],["US$25",25],["US$50",50],["US$100",100]]},
+  {name:"Nintendo eShop",icon:"N",art:"valorant",packs:[["US$10",10],["US$20",20],["US$35",35],["US$50",50],["US$100",100]]}
+];
+const giftGrid = document.querySelector("#giftCardsGrid");
+if (giftGrid) {
+  giftCardCatalog.forEach((card,index) => {
+    const el=document.createElement("article");
+    el.className="product-card";
+    el.innerHTML='<div class="product-art art-'+card.art+'"><span class="product-tag">GIFT CARD</span><span>'+card.icon+'</span></div><div class="product-info"><small>CRÉDITO DIGITAL · USD</small><h3>'+card.name+'</h3><p>Elegí el valor nominal de tu tarjeta.</p><label class="pack-label" for="gift-pack-'+index+'">Valor de la tarjeta</label><select class="pack-select" id="gift-pack-'+index+'">'+card.packs.map((p,i)=>'<option value="'+i+'">'+p[0]+'</option>').join("")+'</select><div class="product-bottom price-line"><strong id="gift-price-'+index+'">'+usd(card.packs[0][1])+'</strong><button class="add-btn" type="button" data-gift-add="'+index+'">Agregar a la bolsa +</button></div></div>';
+    giftGrid.appendChild(el);
+    const select=el.querySelector("select");
+    select.addEventListener("change",()=>{el.querySelector("#gift-price-"+index).textContent=usd(card.packs[Number(select.value)][1]);});
+  });
+  giftGrid.querySelectorAll("[data-gift-add]").forEach(button=>button.addEventListener("click",()=>{
+    const index=Number(button.dataset.giftAdd);
+    const card=giftCardCatalog[index];
+    const select=document.querySelector("#gift-pack-"+index);
+    const pack=card.packs[Number(select.value)];
+    const modal=document.createElement("div");
+    modal.className="confirm-backdrop";modal.id="giftConfirmModal";
+    modal.innerHTML='<section class="confirm-card" role="dialog" aria-modal="true"><button class="confirm-close" type="button">×</button><span class="eyebrow">UMBRA STORE · CONFIRMACIÓN</span><div class="confirm-icon">♡</div><h2>¿Agregar esta gift card?</h2><p class="confirm-product"><b>'+card.name+'</b><br>'+pack[0]+'</p><strong class="confirm-price">'+usd(pack[1])+'</strong><div class="confirm-actions"><button class="secondary-btn" type="button" data-cancel>Cancelar</button><button class="primary-btn" type="button" data-confirm>Agregar a mi bolsa</button></div><small class="checkout-note">Valor nominal en USD. Confirmaremos región y disponibilidad antes del pago.</small></section>';
+    document.body.appendChild(modal);
+    const close=()=>modal.remove();
+    modal.querySelector(".confirm-close").addEventListener("click",close);
+    modal.querySelector("[data-cancel]").addEventListener("click",close);
+    modal.addEventListener("click",e=>{if(e.target===modal)close();});
+    modal.querySelector("[data-confirm]").addEventListener("click",()=>{
+      const cart=readCart();
+      const itemName=card.name+" — "+pack[0];
+      const old=cart.find(item=>item.game===card.name&&item.pack===pack[0]);
+      if(old)old.quantity+=1;
+      else cart.push({game:card.name,pack:pack[0],costBOB:0,priceUSD:pack[1],quantity:1,kind:"giftcard"});
+      saveCart(cart);close();button.textContent="Agregado ✓";
+    });
+  }));
+}
+
 const toggle = document.querySelector("#menuToggle");
 if (toggle) toggle.addEventListener("click", () => { const nav = document.querySelector(".desktop-nav"); if (nav) nav.classList.toggle("menu-open"); });
