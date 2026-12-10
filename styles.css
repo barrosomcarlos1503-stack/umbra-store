@@ -11,3 +11,45 @@
 .portal-hero{position:relative;overflow:hidden}.portal-hero>*:not(.portal-hero-art){position:relative;z-index:1}.portal-hero-art{position:absolute;right:3%;top:55px;width:205px;aspect-ratio:1;object-fit:cover;border-radius:27px;border:1px solid #a86cb7;box-shadow:0 20px 65px #a64bd044;opacity:.92}.portal-hero h1,.portal-hero p{max-width:700px;margin-left:auto;margin-right:auto}.portal-hero p{max-width:560px}@media(max-width:700px){.portal-hero{padding-top:60px}.portal-hero-art{width:135px;right:50%;top:32px;transform:translateX(50%);opacity:.22}.portal-hero .eyebrow,.portal-hero h1,.portal-hero p,.portal-hero .hero-note{position:relative;z-index:2}.portal-hero h1{margin-top:22px}}
 
 .portal-hero-art{display:flex;align-items:center;justify-content:center;gap:32px;text-align:left}.portal-hero-art>div{max-width:600px}.home-mascot{width:min(34vw,300px);border-radius:28px;border:1px solid #694675;box-shadow:0 20px 70px #a04ac544}@media(max-width:700px){.portal-hero-art{flex-direction:column;text-align:center;gap:18px}.home-mascot{width:min(72vw,260px)}}
+
+
+/* UMBRA STORE responsive fixes and checkout flow */
+.home-mascot{display:block;width:min(310px,78vw);height:auto;max-height:340px;object-fit:contain;margin:0 auto 28px;filter:drop-shadow(0 18px 45px #c56dbb55)}
+.portal-hero-art{display:grid;grid-template-columns:minmax(190px,340px) 1fr;align-items:center;gap:38px;text-align:left;padding-top:55px}
+.portal-hero-art p{margin:0;max-width:560px}
+.portal-hero-art .hero-note{margin-top:22px}
+.pack-select{display:block;width:100%;min-width:0;margin:8px 0 14px;padding:11px 30px 11px 10px;border:1px solid #65466e;border-radius:10px;background:#170f1e;color:#fff;font:600 11px "DM Sans",sans-serif}
+.pack-label{display:block;color:#d8c8dc;font-size:10px;font-weight:700}
+.price-line{gap:8px;flex-wrap:wrap}
+.price-line strong{white-space:nowrap}
+.confirm-backdrop{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:18px;background:#08050dd9;backdrop-filter:blur(9px)}
+.confirm-card{width:min(430px,100%);position:relative;padding:30px;border:1px solid #885b91;border-radius:22px;background:linear-gradient(145deg,#2a1d34,#17101f);box-shadow:0 25px 90px #000b;text-align:center}
+.confirm-close{position:absolute;right:15px;top:10px;border:0;background:none;color:#e9d9ee;font-size:28px}
+.confirm-icon,.bag-empty-icon{width:54px;height:54px;margin:17px auto;border-radius:17px;display:grid;place-items:center;background:#492d4b;color:#ff9bc9;font-size:28px}
+.confirm-card h2,.checkout-panel h2,.bag-empty h2{font:700 24px "Space Grotesk",sans-serif;margin:9px 0}
+.confirm-product{color:#cbbbd1;font-size:13px;line-height:1.8}
+.confirm-price{display:block;color:#ffd3e9;font-size:21px;margin:14px}
+.confirm-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.secondary-btn{border:1px solid #684c70;border-radius:12px;background:#21172a;padding:13px 17px;font-size:12px;font-weight:800}
+.confirm-actions .primary-btn{font-size:12px}
+.bag-panel{min-width:0}
+.bag-empty{text-align:center;padding:20px 10px}
+.bag-empty p{color:var(--muted);font-size:12px;margin-bottom:22px}
+.bag-list{display:grid;gap:0}
+.bag-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid #ffffff18}
+.bag-product{min-width:0}
+.bag-product b,.bag-product small{display:block}
+.bag-product b{font-size:13px;overflow-wrap:anywhere}
+.bag-product small{font-size:10px;color:var(--muted);margin-top:5px}
+.bag-row>strong{font-size:12px;white-space:nowrap}
+.remove-item{border:1px solid #75445f;background:#351d30;color:#ffadd1;border-radius:9px;padding:8px 10px;font-size:10px}
+.bag-total{display:flex;justify-content:space-between;gap:12px;padding:22px 0;font-size:15px}
+.bag-total strong{color:#ffd3e9}
+.checkout-panel{margin-top:15px;padding:23px;border:1px solid #76517d;border-radius:16px;background:linear-gradient(145deg,#2a1d34,#1b1323)}
+.checkout-panel>p{color:var(--muted);font-size:11px;line-height:1.7}
+.checkout-check{display:flex;align-items:flex-start;gap:9px;margin:18px 0;color:#e6d7eb;font-size:11px;line-height:1.5}
+.checkout-check input{accent-color:#ff8bc2;margin-top:2px}
+.checkout-btn{width:100%;border:0}
+.checkout-note{display:block;margin-top:13px;color:#a997b0;font-size:9px;line-height:1.6}
+@media(max-width:760px){.portal-hero-art{grid-template-columns:1fr;text-align:center;gap:15px;padding-top:34px}.home-mascot{width:min(230px,65vw);max-height:230px;margin-bottom:5px}.portal-hero-art p{margin-inline:auto}.portal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-bottom:50px}.portal-card{min-height:155px;padding:17px}.portal-card b{font-size:16px}.portal-card small{font-size:10px}.topbar{padding-inline:14px;gap:8px}.brand{font-size:12px;letter-spacing:.04em}.brand small{font-size:7px}.header-actions{gap:6px}.bag-row{grid-template-columns:minmax(0,1fr) auto;gap:9px}.bag-row .remove-item{grid-column:2;justify-self:end}.bag-row>strong{grid-column:2;grid-row:1}.bag-product{grid-row:1 / span 2}.confirm-card{padding:25px 18px}}
+@media(max-width:380px){.portal-grid{grid-template-columns:1fr}.cart-btn{padding:10px;font-size:10px}.brand-mark{width:33px;height:33px}}
