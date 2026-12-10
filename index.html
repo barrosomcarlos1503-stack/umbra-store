@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17101f">
+  <meta name="description" content="UMBRA STORE — tu rincón gamer de otra dimensión.">
+  <title>UMBRA STORE — Pixel magic after dark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="UMBRA STORE inicio">
+      <span class="brand-mark">u<span>✦</span></span><span>UMBRA<span class="brand-light"> STORE</span><small>PIXEL MAGIC AFTER DARK</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#juegos">Videojuegos</a><a href="#giftcards">Gift cards</a><a href="#suscripciones">Suscripciones</a><a href="#coins">UMBRA Coins</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn account-btn" id="accountBtn" aria-label="Mi cuenta">♙</button>
+      <button class="cart-btn" id="cartBtn">Bolsa <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="sparkle">✦</span> TU UNIVERSO GAMER, A TU MANERA</div>
+        <h1>Un poquito <em>dark.</em><br>Mucho más <span>mágico.</span></h1>
+        <p>Recarga, descubre y juega. Todo lo que te gusta, reunido en un rincón hecho para gamers con estilo propio.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#juegos">Explorar tienda <span>↗</span></a><a class="text-link" href="#coins">Conoce las UMBRA Coins</a></div>
+        <div class="hero-note"><span class="status-dot"></span> Tu próxima aventura empieza aquí</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustración decorativa gótica kawaii">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="moon">☾</div><div class="star star-a">✦</div><div class="star star-b">✧</div>
+        <div class="mascot-card"><div class="mascot-ears"><i></i><i></i></div><div class="mascot-face"><span class="face-eye eye-left"></span><span class="face-eye eye-right"></span><span class="face-mouth">⌣</span><span class="face-skull">✿</span></div><div class="mascot-caption">DARK CUTE CLUB</div></div>
+        <div class="floating-tag tag-top">♡ LEVEL UP</div><div class="floating-tag tag-bottom">★ UMBRA CLUB</div>
+      </div>
+    </section>
+
+    <section class="ticker"><div>✦ RECARGAS GAMER <b>✦</b> GIFT CARDS <b>✦</b> SUSCRIPCIONES <b>✦</b> UMBRA COINS <b>✦</b> RECARGAS GAMER <b>✦</b> GIFT CARDS <b>✦</b></div></section>
+
+    <section class="wrap section" id="categorias">
+      <div class="section-heading"><div><span class="eyebrow">ELIGE TU PORTAL</span><h2>¿Qué estás buscando?</h2></div><span class="heading-deco">✧ ｡ﾟ</span></div>
+      <div class="category-grid">
+        <a class="category-card cat-pink" href="#juegos"><span class="category-icon">🎮</span><span><b>Videojuegos</b><small>Recargas y contenido</small></span><i>↗</i></a>
+        <a class="category-card cat-purple" href="#giftcards"><span class="category-icon">🎁</span><span><b>Gift cards</b><small>Crédito para tus plataformas</small></span><i>↗</i></a>
+        <a class="category-card cat-blue" href="#suscripciones"><span class="category-icon">☾</span><span><b>Suscripciones</b><small>Tu entretenimiento favorito</small></span><i>↗</i></a>
+        <a class="category-card cat-gold" href="#coins"><span class="category-icon">✦</span><span><b>UMBRA Coins</b><small>Recompensas de la tienda</small></span><i>↗</i></a>
+      </div>
+    </section>
+
+    <section class="wrap section" id="juegos">
+      <div class="section-heading"><div><span class="eyebrow">POWER UP YOUR GAME</span><h2>Videojuegos <span class="pink">♡</span></h2><p class="section-sub">Tus mundos favoritos, a un clic de distancia.</p></div><a class="view-all" href="#juegos">Ver catálogo <span>↗</span></a></div>
+      <div class="product-grid" id="gamesGrid"></div>
+    </section>
+
+    <section class="wide-promo wrap" id="coins">
+      <div class="promo-symbol">✦</div><div class="promo-copy"><span class="eyebrow">TU FIDELIDAD TIENE PREMIO</span><h2>Brilla con <span>UMBRA COINS</span></h2><p>Acumula monedas en tus compras y descubre recompensas especiales dentro de la tienda.</p><a href="#como-funciona" class="primary-btn">Descubrir recompensas <span>↗</span></a></div>
+      <div class="coin-orbit"><div class="coin coin-main">U<span>✦</span></div><div class="coin coin-small">U</div><div class="coin coin-tiny">✧</div></div>
+    </section>
+
+    <section class="wrap section" id="giftcards">
+      <div class="section-heading"><div><span class="eyebrow">REGALA POSIBILIDADES</span><h2>Gift cards <span class="pink">✧</span></h2><p class="section-sub">Crédito digital para tus plataformas favoritas.</p></div></div>
+      <div class="simple-grid">
+        <article class="simple-card"><div class="platform-icon steam">S</div><div><b>Steam</b><small>Tarjetas de regalo</small></div><span class="soon">Catálogo</span></article>
+        <article class="simple-card"><div class="platform-icon play">P</div><div><b>PlayStation Store</b><small>Crédito para PlayStation</small></div><span class="soon">Catálogo</span></article>
+        <article class="simple-card"><div class="platform-icon xbox">X</div><div><b>Xbox</b><small>Gift cards</small></div><span class="soon">Catálogo</span></article>
+        <article class="simple-card"><div class="platform-icon nintendo">N</div><div><b>Nintendo eShop</b><small>Crédito digital</small></div><span class="soon">Catálogo</span></article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="suscripciones">
+      <div class="section-heading"><div><span class="eyebrow">MÁS FORMAS DE DISFRUTAR</span><h2>Suscripciones <span class="pink">☾</span></h2><p class="section-sub">Estamos preparando este portal para ti.</p></div></div>
+      <div class="subscription-banner"><span class="subscription-moon">☾</span><div><b>Un mundo de entretenimiento</b><p>Próximamente encontrarás aquí las opciones disponibles.</p></div><span class="coming-pill">PRÓXIMAMENTE</span></div>
+    </section>
+
+    <section class="wrap section how-section" id="como-funciona">
+      <div class="section-heading"><div><span class="eyebrow">FÁCIL Y SIN VUELTAS</span><h2>Tu compra en 3 pasos</h2></div></div>
+      <div class="steps"><div><span>01</span><b>Elige</b><p>Encuentra el juego o producto que buscas.</p></div><div><span>02</span><b>Confirma</b><p>Revisa tu pedido y el método de pago disponible.</p></div><div><span>03</span><b>Disfruta</b><p>Recibe las instrucciones de entrega de tu pedido.</p></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="footer-top"><a class="brand" href="#inicio"><span class="brand-mark">u<span>✦</span></span><span>UMBRA<span class="brand-light"> STORE</span><small>PIXEL MAGIC AFTER DARK</small></span></a><p>Un rincón gamer con un toque de magia oscura. ♡</p><a class="support-link" href="https://wa.me/5493764672185" target="_blank" rel="noopener">Soporte por WhatsApp ↗</a></div><div class="footer-bottom"><span>© 2026 UMBRA STORE</span><span>Hecho para jugar a tu manera ✦</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+
+  <div class="modal-backdrop" id="accountModal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+      <button class="modal-close" data-close="accountModal" aria-label="Cerrar">×</button><div class="modal-icon">☾</div><span class="eyebrow">BIENVENIDO AL CLUB</span><h2 id="accountTitle">Tu espacio UMBRA</h2><p>Estamos preparando el acceso seguro a tu cuenta.</p>
+      <div class="auth-preview"><label>Correo electrónico<input type="email" placeholder="tu@correo.com" disabled></label><label>Contraseña<input type="password" placeholder="••••••••" disabled></label><button class="primary-btn full" disabled>Iniciar sesión</button></div>
+      <small class="modal-footnote">El registro y el inicio de sesión se activarán al conectar el servicio seguro de cuentas. No ingreses tus contraseñas todavía.</small>
+    </section>
+  </div>
+  <div class="modal-backdrop" id="cartModal" hidden><section class="modal cart-modal" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><button class="modal-close" data-close="cartModal" aria-label="Cerrar">×</button><span class="eyebrow">TU SELECCIÓN</span><h2 id="cartTitle">Tu bolsa ♡</h2><div id="cartItems" class="cart-items"><p class="empty-cart">Tu bolsa está esperando una aventura.</p></div><button class="primary-btn full" id="checkoutBtn" disabled>Continuar <span>↗</span></button><small class="modal-footnote">La compra y los pagos todavía no están habilitados.</small></section></div>
+  <script src="app.js"></script>
+</body>
+</html>
