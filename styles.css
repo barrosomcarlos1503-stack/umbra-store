@@ -97,3 +97,80 @@
   .portal-hero-art>div{padding:0 8px}
   .portal-hero-art h1{font-size:clamp(38px,10vw,52px)}
 }
+
+
+/* FINAL FIX: hero must stay in normal document flow (override legacy absolute banner rules) */
+.portal-hero.portal-hero-art{
+  position:relative !important;
+  inset:auto !important;
+  right:auto !important;
+  top:auto !important;
+  width:100% !important;
+  height:auto !important;
+  min-height:0 !important;
+  max-width:100% !important;
+  aspect-ratio:auto !important;
+  object-fit:initial !important;
+  overflow:visible !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:stretch !important;
+  justify-content:flex-start !important;
+  gap:22px !important;
+  margin:0 !important;
+  padding:28px 0 34px !important;
+  text-align:center !important;
+  transform:none !important;
+  z-index:auto !important;
+}
+.portal-hero.portal-hero-art .home-mascot{
+  position:relative !important;
+  inset:auto !important;
+  display:block !important;
+  width:100% !important;
+  max-width:100% !important;
+  height:clamp(175px, 34vw, 290px) !important;
+  max-height:none !important;
+  aspect-ratio:auto !important;
+  margin:0 !important;
+  padding:8px !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  transform:none !important;
+  opacity:1 !important;
+  border:1px solid #76517d !important;
+  border-radius:24px !important;
+  background:radial-gradient(ellipse at 50% 45%,#493052 0%,#281b34 58%,#17101f 100%) !important;
+  box-shadow:0 18px 55px #a04ac533 !important;
+}
+.portal-hero.portal-hero-art>div{
+  position:relative !important;
+  inset:auto !important;
+  width:100% !important;
+  max-width:760px !important;
+  margin:0 auto !important;
+  transform:none !important;
+  text-align:center !important;
+  z-index:1 !important;
+}
+.portal-grid{
+  position:relative !important;
+  clear:both !important;
+  margin-top:0 !important;
+  z-index:0 !important;
+}
+@media(max-width:760px){
+  .portal-hero.portal-hero-art{
+    position:relative !important;
+    display:flex !important;
+    flex-direction:column !important;
+    gap:18px !important;
+    padding:22px 0 28px !important;
+  }
+  .portal-hero.portal-hero-art .home-mascot{
+    width:100% !important;
+    height:clamp(170px,52vw,235px) !important;
+    max-height:none !important;
+    object-fit:contain !important;
+  }
+}
