@@ -43,6 +43,31 @@ const catalog = [
       ["Pase crepuscular",114.89],["172 diamantes + pase semanal",57.09],["257 diamantes + pase semanal",74.26],
       ["50 + 50 diamantes",11.01],["150 + 150 diamantes",32.98],["250 + 250 diamantes",54.86],["500 + 500 diamantes",111.37]
     ]
+  },
+  {
+    name: "EA Sports FC Mobile", category: "FC POINTS Y SILVER", desc: "FC Points, Silver, boosters y pases.",
+    icon: "⚽", art: "ml", tag: "SPORTS", source: "https://bonoxs.com/bo/ea-sports-fc-mobile-bo",
+    packs: [
+      ["Booster Diario A (99 Silver)",6.99],["Booster Diario D (499 Silver)",34.49],
+      ["Oferta Mini FP (100 FC Points)",6.99],["Oferta FP (500 FC Points)",34.49],
+      ["Oferta Pro FP (1.000 FC Points)",68.99],["Ultra FP (2.000 FC Points)",137.49],
+      ["Ticket Pase Estelar Premium",68.99],["Paquete Pase Estelar Premium",137.49],
+      ["39 Silver",2.99],["99 Silver",6.99],["499 Silver",34.49],["999 Silver",68.99],
+      ["1.999 Silver",137.49],["4.999 Silver",344.99],["9.999 Silver",688.99],
+      ["48 FC Points",2.99],["120 FC Points",6.99],["624 FC Points",34.49],
+      ["1.284 FC Points",68.99],["2.640 FC Points",137.49],["6.900 FC Points",344.99],["14.400 FC Points",688.99]
+    ]
+  },
+  {
+    name: "League of Legends", category: "RIOT POINTS", desc: "Códigos de RP y giros de gacha.",
+    icon: "✦", art: "valorant", tag: "RIOT", source: "https://bonoxs.com/bo/league-of-legends-lan",
+    packs: [
+      ["685 RP",63.18],["1.495 RP",126.36],["2.260 RP",189.54],["2.990 RP",252.72],
+      ["3.800 RP",315.90],["4.485 RP",379.08],["5.295 RP",442.26],["7.780 RP",631.80],
+      ["12.670 RP",1010.88],["14.930 RP",1200.42],
+      ["1 tirada Gacha",63.18],["5 tiradas Gacha",189.54],["10 tiradas Gacha",379.08],
+      ["20 tiradas Gacha",694.98],["40 tiradas Gacha",1326.78],["50 tiradas Gacha",1642.68]
+    ]
   }
 ];
 
