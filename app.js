@@ -107,29 +107,67 @@ if (grid) {
   });
 }
 
-document.querySelectorAll("[data-add]").forEach(button => button.addEventListener("click", () => {
-  const index = Number(button.dataset.add);
+function readCart() {
+  try { return JSON.parse(localStorage.getItem("umbra_cart") || "[]"); }
+  catch { return []; }
+}
+function saveCart(cart) { localStorage.setItem("umbra_cart", JSON.stringify(cart)); }
+function addSelectedProduct(index) {
   const game = catalog[index];
   const select = document.querySelector("#pack-" + index);
+  if (!game || !select) return;
   const pack = game.packs[Number(select.value)];
-  const cart = JSON.parse(localStorage.getItem("umbra_cart") || "[]");
+  const cart = readCart();
   const existing = cart.find(item => item.game === game.name && item.pack === pack[0]);
   if (existing) existing.quantity += 1;
   else cart.push({ game: game.name, pack: pack[0], costBOB: pack[1], priceUSD: priceFor(pack[1]), quantity: 1 });
-  localStorage.setItem("umbra_cart", JSON.stringify(cart));
-  button.textContent = "Agregado ✓";
-  setTimeout(() => button.textContent = "Agregar a la bolsa +", 1200);
-}));
-const priceNotice = document.querySelector("#pricingNotice");
-if (priceNotice) priceNotice.textContent = "Precios estimados en USD. Conversión usada: Bs 13 = US$1. Se aplica un margen orientativo del 35% y una comisión PayPal estimada de 5,4% + US$0,30. La tarifa real depende de la cuenta y del medio de pago; confirmar antes de vender.";
+  saveCart(cart);
+  closeConfirm();
+  const button = document.querySelector('[data-add="' + index + '"]');
+  if (button) { button.textContent = "Agregado ✓"; setTimeout(() => button.textContent = "Agregar a la bolsa +", 1300); }
+}
+function closeConfirm() {
+  document.querySelector("#addConfirmModal")?.remove();
+}
+function showConfirm(index) {
+  const game = catalog[index];
+  const select = document.querySelector("#pack-" + index);
+  const pack = game.packs[Number(select.value)];
+  closeConfirm();
+  const modal = document.createElement("div");
+  modal.id = "addConfirmModal";
+  modal.className = "confirm-backdrop";
+  modal.innerHTML = '<section class="confirm-card" role="dialog" aria-modal="true" aria-labelledby="confirmTitle"><button class="confirm-close" type="button" aria-label="Cerrar">×</button><span class="eyebrow">UMBRA STORE · CONFIRMACIÓN</span><div class="confirm-icon">♡</div><h2 id="confirmTitle">¿Agregar este producto?</h2><p class="confirm-product"><b>' + game.name + '</b><br>' + pack[0] + '</p><strong class="confirm-price">' + usd(priceFor(pack[1])) + '</strong><div class="confirm-actions"><button class="secondary-btn" type="button" data-cancel>Cancelar</button><button class="primary-btn" type="button" data-confirm>Agregar a mi bolsa</button></div></section>';
+  document.body.appendChild(modal);
+  modal.querySelector(".confirm-close").addEventListener("click", closeConfirm);
+  modal.querySelector("[data-cancel]").addEventListener("click", closeConfirm);
+  modal.addEventListener("click", event => { if (event.target === modal) closeConfirm(); });
+  modal.querySelector("[data-confirm]").addEventListener("click", () => addSelectedProduct(index));
+}
+document.querySelectorAll("[data-add]").forEach(button => button.addEventListener("click", () => showConfirm(Number(button.dataset.add))));
+
 const bag = document.querySelector("#bagItems");
 if (bag) {
-  const cart = JSON.parse(localStorage.getItem("umbra_cart") || "[]");
-  if (!cart.length) bag.innerHTML = '<p>Tu bolsa está vacía por ahora.</p>';
-  else {
-    bag.innerHTML = cart.map((item,i) => '<article class="bag-row"><div><b>'+item.game+'</b><small>'+item.pack+' · Cantidad: '+item.quantity+'</small></div><strong>'+usd(item.priceUSD*item.quantity)+'</strong><button type="button" class="remove-item" data-remove="'+i+'">Quitar</button></article>').join('') + '<div class="bag-total"><b>Total estimado</b><strong>'+usd(cart.reduce((sum,item)=>sum+item.priceUSD*item.quantity,0))+'</strong></div><p class="notice">La bolsa guarda tu selección en este dispositivo. El pago y la entrega automática todavía no están habilitados.</p>';
-    bag.querySelectorAll("[data-remove]").forEach(button => button.addEventListener("click",()=>{cart.splice(Number(button.dataset.remove),1);localStorage.setItem("umbra_cart",JSON.stringify(cart));location.reload();}));
+  function renderBag() {
+    const cart = readCart();
+    if (!cart.length) {
+      bag.innerHTML = '<div class="bag-empty"><div class="bag-empty-icon">♡</div><h2>Tu bolsa está vacía</h2><p>Cuando agregues un producto, aparecerá aquí.</p><a class="primary-btn" href="juegos.html">Explorar videojuegos ↗</a></div>';
+      return;
+    }
+    const total = cart.reduce((sum,item) => sum + Number(item.priceUSD) * Number(item.quantity), 0);
+    bag.innerHTML = '<div class="bag-list">' + cart.map((item,i) => '<article class="bag-row"><div class="bag-product"><b>' + item.game + '</b><small>' + item.pack + ' · Cantidad: ' + item.quantity + '</small></div><strong>' + usd(item.priceUSD*item.quantity) + '</strong><button type="button" class="remove-item" data-remove="' + i + '">Quitar</button></article>').join("") + '</div><div class="bag-total"><span>Total estimado</span><strong>' + usd(total) + '</strong></div><section class="checkout-panel"><span class="eyebrow">ÚLTIMO PASO</span><h2>Confirmar pedido</h2><p>Revisá tu selección antes de solicitar las instrucciones de pago. El pago no se procesa dentro de esta página.</p><label class="checkout-check"><input type="checkbox" id="orderConsent"> Confirmo que los productos y cantidades son correctos.</label><button type="button" class="primary-btn checkout-btn" id="requestPayment">Continuar para coordinar el pago ↗</button><small class="checkout-note">El pago y la entrega deben ser coordinados por el adulto responsable de la tienda. No compartas contraseñas ni códigos de verificación.</small></section>';
+    bag.querySelectorAll("[data-remove]").forEach(button => button.addEventListener("click", () => {
+      const next = readCart(); next.splice(Number(button.dataset.remove),1); saveCart(next); renderBag();
+    }));
+    bag.querySelector("#requestPayment").addEventListener("click", () => {
+      if (!bag.querySelector("#orderConsent").checked) { alert("Marcá la confirmación para continuar."); return; }
+      const lines = readCart().map(item => '- ' + item.game + ' / ' + item.pack + ' x' + item.quantity + ' — ' + usd(item.priceUSD*item.quantity)).join("%0A");
+      const amount = usd(total);
+      const message = "Hola, quiero solicitar instrucciones para este pedido de UMBRA STORE:%0A" + lines + "%0ATotal estimado: " + amount + "%0AEntiendo que el pago se coordina con el adulto responsable de la tienda.";
+      window.open("https://wa.me/5493764672185?text=" + encodeURIComponent(decodeURIComponent(message)), "_blank", "noopener");
+    });
   }
+  renderBag();
 }
 const toggle = document.querySelector("#menuToggle");
 if (toggle) toggle.addEventListener("click", () => document.querySelector(".desktop-nav")?.classList.toggle("menu-open"));
