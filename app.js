@@ -1,13 +1,15 @@
 // UMBRA STORE — catálogo con precios de referencia BONOXS Bolivia.
 // Actualizado el 09-12-2026. Tipo de cambio BCB: Bs 12,08 por USD.
 // Comisión PayPal estimada para simulación: 5,4% + USD 0,30.
-// El precio base mínimo de cada artículo es USD 1,00; el precio mostrado
-// incluye un gross-up estimado para cubrir esa comisión. Confirmar tarifa
-// real de la cuenta PayPal antes de habilitar cobros.
+// Estrategia comercial estilo tienda gamer de EE. UU.: margen orientativo
+// del 35%, precios terminados en .99 y mínimo de venta de USD 1,99.
+// Simulación únicamente: confirmar costes reales y tarifa PayPal antes de vender.
 const FX_BOB_PER_USD = 12.08;
 const PAYPAL_RATE = 0.054;
 const PAYPAL_FIXED_USD = 0.30;
 const MIN_BASE_USD = 1.00;
+const RETAIL_MARGIN = 0.35;
+const MIN_RETAIL_USD = 1.99;
 
 const catalog = [
   {
@@ -76,8 +78,12 @@ function usd(value) {
 }
 function priceFor(bob) {
   const converted = bob / FX_BOB_PER_USD;
-  const base = Math.max(MIN_BASE_USD, converted);
-  return Math.ceil(((base + PAYPAL_FIXED_USD) / (1 - PAYPAL_RATE)) * 100) / 100;
+  const costFloor = Math.max(MIN_BASE_USD, converted);
+  const withMargin = costFloor * (1 + RETAIL_MARGIN);
+  const paypalCovered = (withMargin + PAYPAL_FIXED_USD) / (1 - PAYPAL_RATE);
+  // Redondea hacia arriba al siguiente precio comercial terminado en .99.
+  const retail = Math.max(MIN_RETAIL_USD, Math.ceil(paypalCovered - 0.99) + 0.99);
+  return Math.round(retail * 100) / 100;
 }
 
 const grid = document.querySelector("#gamesGrid");
@@ -113,7 +119,7 @@ if (grid) {
 
 const priceNotice = document.querySelector("#pricingNotice");
 if (priceNotice) {
-  priceNotice.textContent = "Precios de referencia convertidos desde BONOXS Bolivia con Bs 12,08 = USD 1 (BCB, 09/12/2026). El importe mostrado incluye una comisión PayPal estimada de 5,4% + USD 0,30 y un mínimo de USD 1,00 antes de comisión. La tarifa real puede variar según la cuenta y el país. Precios sujetos a cambios; verificá disponibilidad en BONOXS antes de comprar.";
+  priceNotice.textContent = "Precios comerciales en USD con presentación estilo tienda gamer de EE. UU.: margen orientativo del 35%, terminación .99 y mínimo de venta de USD 1.99. Se calcula usando costes de referencia convertidos a USD y una comisión PayPal estimada de 5,4% + USD 0,30. La tarifa y el coste real pueden variar; confirmar ambos antes de habilitar compras. Precios y disponibilidad sujetos a cambios.";
 }
 
 let authMode = "login";
