@@ -57,3 +57,43 @@
 
 /* Mobile menu visibility fix */
 @media(max-width:650px){.desktop-nav.menu-open{display:flex;position:absolute;top:70px;left:0;right:0;z-index:30;background:#1b1322;padding:20px 25px;flex-direction:column;border-bottom:1px solid var(--line);box-shadow:0 18px 35px #0008}}
+
+
+/* Home hero: mascot as a clear, wide banner on mobile and desktop */
+.portal-hero.portal-hero-art{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  justify-content:flex-start;
+  gap:22px;
+  width:100%;
+  max-width:100%;
+  padding:28px 0 34px;
+  text-align:center;
+  overflow:visible;
+}
+.portal-hero-art .home-mascot{
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:clamp(175px, 34vw, 290px);
+  max-height:none;
+  margin:0;
+  padding:8px;
+  object-fit:contain;
+  object-position:center;
+  border:1px solid #76517d;
+  border-radius:24px;
+  background:radial-gradient(ellipse at 50% 45%,#493052 0%,#281b34 58%,#17101f 100%);
+  box-shadow:0 18px 55px #a04ac533;
+}
+.portal-hero-art>div{width:100%;max-width:760px;margin:0 auto;text-align:center}
+.portal-hero-art h1{margin:12px auto 14px}
+.portal-hero-art p{margin:0 auto;max-width:580px}
+.portal-hero-art .hero-note{justify-content:center}
+@media(max-width:760px){
+  .portal-hero.portal-hero-art{display:flex;flex-direction:column;gap:18px;padding:22px 0 28px}
+  .portal-hero-art .home-mascot{width:100%;height:clamp(170px,52vw,235px);max-height:none;object-fit:contain;margin:0 auto}
+  .portal-hero-art>div{padding:0 8px}
+  .portal-hero-art h1{font-size:clamp(38px,10vw,52px)}
+}
