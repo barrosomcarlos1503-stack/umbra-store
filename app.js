@@ -62,6 +62,11 @@ const catalog = [
   { name:"Super Smash Bros. Ultimate — Fighters Pass",category:"EXPANSIÓN DIGITAL",desc:"Pase de luchadores para Super Smash Bros.",icon:"✦",art:"ml",tag:"NINTENDO",packs:[["Fighters Pass",309.24]]},
   { name:"Super Mario RPG",category:"JUEGO DIGITAL",desc:"Juego digital para Nintendo Switch.",icon:"M",art:"ml",tag:"NINTENDO",packs:[["Juego completo",729.22]]},
   { name:"SteamWorld Build",category:"JUEGO DIGITAL",desc:"Juego digital para PC.",icon:"⚙",art:"valorant",tag:"INDIE",packs:[["Juego completo",163.55]]}
+,
+  { name:"RuneScape",category:"CRÉDITO DIGITAL",desc:"Tarjeta digital para RuneScape.",icon:"R",art:"valorant",tag:"PC",packs:[["25 USD",314.34]]},
+  { name:"Vendir: Plague of Lies",category:"JUEGO DIGITAL",desc:"Juego digital para PC.",icon:"V",art:"ml",tag:"INDIE",packs:[["Juego completo",79.55]]},
+  { name:"Football Dream: Be a Pro",category:"PUNTOS PREMIUM",desc:"Puntos premium para tu cuenta.",icon:"⚽",art:"ml",tag:"SPORTS",packs:[["60 puntos",11.94],["180 puntos",31.83],["300 puntos",51.72],["680 puntos",105.44],["940 puntos",159.15],["1.280 puntos",212.86],["1.980 puntos",318.30],["3.120 puntos",530.50],["6.480 puntos",1060.34]]},
+  { name:"Racing Master",category:"GEMAS Y PASES",desc:"Gemas y paquetes de temporada.",icon:"🏎",art:"ml",tag:"RACING",packs:[["70 + 4 Gemas",12.45],["Tarjeta semanal",12.45],["Paquete de atuendo",12.95],["140 + 7 Gemas",25.02],["Tarjeta mensual",28.79],["210 + 11 Gemas",37.60],["Mejora MP Premium",56.46],["350 + 18 Gemas",62.74],["MP Deluxe",62.74],["Fondo de crecimiento",81.60],["MP Premium",119.32],["700 + 35 Gemas",125.61],["1.000 + 50 Gemas",182.19],["Pack coche legendario",182.19],["Mejora MP",243.80],["1.400 + 70 Gemas",251.35],["MP Bundle",307.93],["2.100 + 105 Gemas",377.08],["3.400 + 170 Gemas",628.55],["6.600 + 330 Gemas",1257.23]]}
 
 ];
 
