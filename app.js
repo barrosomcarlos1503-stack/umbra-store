@@ -170,4 +170,4 @@ if (bag) {
   renderBag();
 }
 const toggle = document.querySelector("#menuToggle");
-if (toggle) toggle.addEventListener("click", () => document.querySelector(".desktop-nav")?.classList.toggle("menu-open"));
+if (toggle) toggle.addEventListener("click", () => { const nav = document.querySelector(".desktop-nav"); if (nav) nav.classList.toggle("menu-open"); });
