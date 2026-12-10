@@ -1,9 +1,7 @@
-// UMBRA STORE — catálogo con precios de referencia BONOXS Bolivia.
-// Actualizado el 09-12-2026. Tipo de cambio BCB: Bs 12,08 por USD.
-// Comisión PayPal estimada para simulación: 5,4% + USD 0,30.
-// Estrategia comercial estilo tienda gamer de EE. UU.: margen orientativo
-// del 35%, precios terminados en .99 y mínimo de venta de USD 1,99.
-// Simulación únicamente: confirmar costes reales y tarifa PayPal antes de vender.
+// UMBRA STORE — precios de referencia consultados en el catálogo Bolivia.
+// Conversión solicitada: Bs 13 por USD 1. Margen orientativo: 35%.
+// PayPal estimado para simulación: 5,4% + USD 0,30 por operación.
+// No hay precio mínimo artificial. Confirmar costes y tarifa real antes de vender.
 const FX_BOB_PER_USD = 13;
 const PAYPAL_RATE = 0.054;
 const PAYPAL_FIXED_USD = 0.30;
@@ -59,6 +57,11 @@ const catalog = [
   { name:"Whiteout Survival",category:"FROST STARS",desc:"Frost Stars para tu cuenta.",icon:"❄",art:"ml",tag:"STRATEGY",packs:[["99 Frost Stars",14.21],["299 Frost Stars",43.00],["499 Frost Stars",72.05],["999 Frost Stars",144.34],["1.999 Frost Stars",288.69],["4.999 Frost Stars",721.72],["7.499 Frost Stars",1082.46],["9.999 Frost Stars",1443.70],["18.495 Frost Stars",2670.51]]},
   { name:"Honor of Kings",category:"FICHAS Y TOKENS",desc:"Fichas y tokens para Honor of Kings.",icon:"♛",art:"ml",tag:"MOBA",packs:[["80 Fichas",12.45],["240 Tokens",37.60],["400 Tokens",62.74],["560 Tokens",87.89],["830 Tokens",125.61],["1.245 Tokens",188.48],["2.508 Tokens",377.08],["4.180 Tokens",628.55],["8.360 Tokens",1257.23]]},
   { name:"Viking Rise",category:"CRISTALES",desc:"Cristales para tu cuenta IGG.",icon:"⚒",art:"valorant",tag:"STRATEGY",packs:[["99 Cristales",12.45],["499 Cristales",62.74],["999 Cristales",125.61],["1.999 Cristales",251.35],["4.999 Cristales",628.55],["9.999 Cristales",1257.23]]}
+,
+  { name:"Super Smash Bros. Ultimate",category:"JUEGO DIGITAL",desc:"Juego digital para Nintendo Switch.",icon:"S",art:"ml",tag:"NINTENDO",packs:[["Juego completo",729.22]]},
+  { name:"Super Smash Bros. Ultimate — Fighters Pass",category:"EXPANSIÓN DIGITAL",desc:"Pase de luchadores para Super Smash Bros.",icon:"✦",art:"ml",tag:"NINTENDO",packs:[["Fighters Pass",309.24]]},
+  { name:"Super Mario RPG",category:"JUEGO DIGITAL",desc:"Juego digital para Nintendo Switch.",icon:"M",art:"ml",tag:"NINTENDO",packs:[["Juego completo",729.22]]},
+  { name:"SteamWorld Build",category:"JUEGO DIGITAL",desc:"Juego digital para PC.",icon:"⚙",art:"valorant",tag:"INDIE",packs:[["Juego completo",163.55]]}
 
 ];
 
