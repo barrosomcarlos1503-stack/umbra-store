@@ -13,36 +13,17 @@ const catalog = [
   {
     name: "Roblox", category: "ROBux", desc: "Códigos oficiales de Robux.",
     icon: "◈", art: "roblox", tag: "POPULAR", source: "",
-    packs: [
-      ["10 Robux",2.20],["20 Robux",4.24],["30 Robux",6.21],["40 Robux",8.15],["50 Robux",8.63],
-      ["100 Robux",15.66],["150 Robux",23.40],["200 Robux",30.78],["300 Robux",42.31],["400 Robux",55.59],
-      ["500 Robux",65.71],["600 Robux",78.74],["800 Robux",104.40],["1.000 Robux",126.36],
-      ["1.200 Robux",160.54],["1.300 Robux",165.53],["1.500 Robux",189.54],["1.700 Robux",216.08],
-      ["2.000 Robux",252.72],["2.500 Robux",315.90],["2.800 Robux",355.07],["3.000 Robux",379.08],
-      ["3.500 Robux",442.26],["4.000 Robux",505.44],["4.500 Robux",568.62],["5.000 Robux",631.80],["7.500 Robux",947.70]
-    ]
+    packs: [["10 Robux",2.19],["20 Robux",4.22],["30 Robux",6.18],["40 Robux",8.11],["50 Robux",8.59],["100 Robux",15.58],["150 Robux",23.28],["200 Robux",30.63],["300 Robux",42.10],["400 Robux",55.31],["500 Robux",65.38],["600 Robux",78.35],["800 Robux",103.88],["1.000 Robux",125.74],["1.200 Robux",159.75],["1.300 Robux",164.71],["1.500 Robux",188.60],["1.700 Robux",215.01],["2.000 Robux",251.47],["2.500 Robux",314.34],["2.800 Robux",353.32],["3.000 Robux",377.21],["3.500 Robux",440.08],["4.000 Robux",502.94],["4.500 Robux",565.81],["5.000 Robux",628.68],["7.500 Robux",943.02]]
   },
   {
     name: "Free Fire", category: "DIAMANTES Y PASES", desc: "Diamantes, pase y tarjetas.",
     icon: "🔥", art: "freefire", tag: "GAMER PICK", source: "",
-    packs: [
-      ["110 diamantes",13.37],["220 diamantes",26.74],["341 diamantes",36.35],["451 diamantes",49.72],
-      ["572 diamantes",62.47],["682 diamantes",75.84],["1.166 diamantes",114.16],["1.738 diamantes",176.63],
-      ["2.398 diamantes",230.63],["3.080 diamantes",306.47],["6.160 diamantes",568.97],["7.667 diamantes",719.48],
-      ["Pase Booyah temporada",59.71],["Tarjeta mensual",185.75]
-    ]
+    packs: [["110 diamantes",13.30],["220 diamantes",26.61],["341 diamantes",36.17],["451 diamantes",49.48],["572 diamantes",62.16],["682 diamantes",75.47],["1.166 diamantes",113.59],["1.738 diamantes",175.75],["2.398 diamantes",229.49],["3.080 diamantes",304.96],["6.160 diamantes",566.16],["7.667 diamantes",715.93],["Pase Booyah temporada",59.41],["Tarjeta mensual 30 días",184.83]]
   },
   {
     name: "Mobile Legends", category: "DIAMANTES, PASES Y COMBOS", desc: "Diamantes, pases y combos.",
     icon: "⚔️", art: "ml", tag: "MOBA", source: "",
-    packs: [
-      ["23 diamantes",5.43],["47 diamantes",10.87],["86 diamantes",17.42],["172 diamantes",34.81],
-      ["257 diamantes",51.98],["343 diamantes",69.40],["706 diamantes",139.24],["1.498 diamantes",295.90],
-      ["2.195 diamantes",417.73],["3.688 diamantes",696.22],["5.532 diamantes",1044.32],["9.288 diamantes",1740.54],
-      ["Paquete semanal élite",10.52],["Pase semanal 7 días",22.28],["Paquete mensual épico",51.96],
-      ["Pase crepuscular",114.89],["172 diamantes + pase semanal",57.09],["257 diamantes + pase semanal",74.26],
-      ["50 + 50 diamantes",11.01],["150 + 150 diamantes",32.98],["250 + 250 diamantes",54.86],["500 + 500 diamantes",111.37]
-    ]
+    packs: [["23 diamantes",5.41],["47 diamantes",10.81],["86 diamantes",17.41],["172 diamantes",34.80],["257 diamantes",51.96],["343 diamantes",69.37],["706 diamantes",139.19],["1.498 diamantes",295.78],["2.195 diamantes",417.56],["3.688 diamantes",695.93],["5.532 diamantes",1043.90],["9.288 diamantes",1739.83],["Paquete semanal élite",10.52],["Pase semanal 7 días",22.27],["Paquete mensual épico",51.94],["Pase crepuscular",114.84],["172 diamantes + pase semanal",57.07],["257 diamantes + pase semanal",74.23],["50 + 50 diamantes",11.00],["150 + 150 diamantes",32.96],["250 + 250 diamantes",54.83],["500 + 500 diamantes",111.33]]
   },
   {
     name: "EA Sports FC Mobile", category: "FC POINTS Y SILVER", desc: "FC Points, Silver, boosters y pases.",
